@@ -1,22 +1,87 @@
-<h1 align="center">Hola 👋, I'm Leigh</h1>
-<h3 align="center">Creative Director @ [Liftoff Creative](https://liftoff.cr)<br />
-
-- 🌱 I’m currently learning **Flutter, TypeScript & Go (Soon)**
-
-- 👨‍💻 All of my projects are available at [leigh.io/projects](leigh.io/projects)
-
-- 📫 How to reach me **lb@leigh.io**
-
-- 📄 Know about my experiences [leigh.io](leigh.io)
-
-- ⚡ Fun fact **I drink way too much coffee for a normal human...**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/leigh-brownfield-2586a097/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="leigh-brownfield-2586a097/" height="30" width="40" /></a>
-<a href="https://fb.com/leigh.brownfield" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="leigh.brownfield" height="30" width="40" /></a>
-<a href="https://instagram.com/perf3ktion" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="perf3ktion" height="30" width="40" /></a>
+<h1 align="center">Hey, I'm Leigh 👋</h1>
+ 
+<p align="center">
+  <b>Pre-sales Engineer</b> at the Australian Centre for Advanced Computing and Communications (AC3)<br/>
+  Cloud, Linux and infrastructure by day · building apps and breaking things by night<br/>
+  📍 Melbourne, Australia
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://rubyonrails.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://leigh.io"><img src="https://img.shields.io/badge/leigh.io-000000?style=flat-square&logo=About.me&logoColor=white" alt="Website"/></a>
+  <a href="https://linkedin.com/in/leigh-brownfield-2586a097/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:lb@leigh.io"><img src="https://img.shields.io/badge/lb@leigh.io-EA4335?style=flat-square&logo=maildotru&logoColor=white" alt="Email"/></a>
+  <a href="https://instagram.com/perf3ktion"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://fb.com/leigh.brownfield"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></a>
+</p>
+---
+ 
+### About
+ 
+- 💼 **Day job:** pre-sales engineering, helping customers design cloud and infrastructure solutions that actually fit
+- 🛠️ **Side quests:** shipping my own apps, tinkering in the homelab, and getting into security research
+- 📚 **Currently studying:** AWS Certified Solutions Architect – Professional
+- ☕ **Fun fact:** I drink way too much coffee for a normal human
+### Certifications
+ 
+<p>
+  <img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900" alt="AWS Solutions Architect – Associate"/>
+  <img src="https://img.shields.io/badge/AWS-SysOps_Administrator_Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900" alt="AWS SysOps Administrator – Associate"/>
+  <img src="https://img.shields.io/badge/AWS-Solutions_Architect_Professional_(in_progress)-555555?style=flat-square&logo=amazonwebservices&logoColor=FF9900" alt="AWS Solutions Architect – Professional (in progress)"/>
+</p>
+### Featured projects
+ 
+| Project | What it is | Built with |
+|---|---|---|
+| 📖 **[Dokusho (読書)](https://getdokusho.app)** | A reading tracker PWA with Goodreads import, barcode scanning, custom shelves, reading journals and yearly goals | Vue 3 · Node/Express · PostgreSQL · Railway · GitHub Actions |
+| 📚 **[Carta](https://leigh.io/projects)** | A native macOS ebook library manager. A clean-room, open-source (MPL 2.0) alternative to Calibre | Swift · SwiftUI · SwiftData |
+ 
+➡️ Everything else lives at **[leigh.io/projects](https://leigh.io/projects)**
+ 
+### Security research
+ 
+I'm getting into vulnerability research: auditing my own apps and digging into public CVEs (especially in the PHP world) to understand how they happen and how to defend against them. Defensive and responsible disclosure only.
+ 
+### Tech stack
+ 
+**Languages and frameworks**
+<p>
+  <img src="https://skillicons.dev/icons?i=ruby,rails,php,bash,py,fastapi,js,ts,vue,nodejs,swift&perline=11" alt="Languages and frameworks"/>
+</p>
+**Cloud, infrastructure and data**
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,linux,docker,kubernetes,githubactions,jenkins,postgres,mysql,elasticsearch&perline=11" alt="Cloud and infrastructure"/>
+</p>
+**Design**
+<p>
+  <img src="https://skillicons.dev/icons?i=ps,ai" alt="Design tools"/>
+</p>
+### GitHub activity
+ 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=perf3ktion&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=perf3ktion&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=perf3ktion&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=perf3ktion&layout=compact&hide_border=true&theme=default" alt="Top languages" />
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=perf3ktion&hide_border=true&theme=transparent&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" />
+    <img src="https://streak-stats.demolab.com?user=perf3ktion&hide_border=true&theme=default" alt="GitHub streak" />
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=perf3ktion&hide_border=true&bg_color=00000000&color=c9d1d9&line=58a6ff&point=c9d1d9&area=true&area_color=58a6ff" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=perf3ktion&hide_border=true&bg_color=00000000&color=24292f&line=0969da&point=24292f&area=true&area_color=0969da" alt="Contribution activity graph" />
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/perf3ktion/perf3ktion/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/perf3ktion/perf3ktion/output/github-snake.svg" alt="Contribution snake" />
+  </picture>
+</p>
+ 
